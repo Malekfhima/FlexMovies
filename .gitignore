@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+backend/vendor/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Builds
+frontend/dist/
+backend/public/storage/
+
+# Logs & caches
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.phpunit.result.cache
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+
+# IDE
+.vscode/
+.idea/
